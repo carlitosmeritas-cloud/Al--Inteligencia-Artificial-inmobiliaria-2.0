@@ -11,7 +11,7 @@ print("=" * 60)
 print("🤖 IA - INTELIGENCIA ARTIFICIAL INMOBILIARIA 2.0")
 print("=" * 60)
 
-torch.manual_seed(42)  # mismos resultados en cada ejecución
+torch.manual_seed(42)  
 
 
 # ==========================================
@@ -22,7 +22,6 @@ X_media = X.mean(dim=0)
 X_desv = X.std(dim=0)
 X_desv[X_desv == 0] = 1
 
-# Logaritmo del precio: así nunca salen precios negativos
 Y_log = torch.log(Y)
 Y_media = Y_log.mean()
 Y_desv = Y_log.std()
