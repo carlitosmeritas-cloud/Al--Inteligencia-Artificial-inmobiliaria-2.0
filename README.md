@@ -7,6 +7,4 @@ Incluye:
 Red neuronal creada con PyTorch
 Regresión lineal para comparar resultados
 Interfaz gráfica hecha con Tkinter
-Gráficas para evaluar las predicciones
-
-Aviso: es un proyecto de aprendizaje. Los datos no están verificados y parte de ellos son ejemplos inventados, así que las predicciones no sustituyen una tasación profesional.
+Gráficas para evaluar las predicciones.
