@@ -38,7 +38,7 @@ columnas_requeridas = [
     "balcon",
     "cantidad_closets",
     "terreno_m2",
-    "precio_sin_verificar"
+    "precio"
 ]
 
 for columna in columnas_requeridas:
@@ -104,7 +104,7 @@ for fila in filas:
     # Precio de la vivienda
 
     etiquetas.append([
-        float(fila["precio_sin_verificar"])
+        float(fila["precio"])
     ])
 
 
